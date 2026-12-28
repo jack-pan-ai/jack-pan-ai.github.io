@@ -1,205 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qilong Pan - Academic Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qilong Pan 潘启龙</title>
+<meta name="description" content="Qilong Pan (潘启龙), Senior Principal AI Researcher at HUMAIN. GPU optimization, voice AI, efficient LLM inference.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
+ul,ol{list-style:none}
+img{display:block}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+html[lang=en] body [lang=zh],html[lang=zh] body [lang=en]{display:none}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:14px;background:none;border:0;color:var(--mute);padding:6px 8px;cursor:pointer;border-radius:4px}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.lang button:hover{color:var(--ink)}
+:root{--ink:#1c2521;--mute:#5d6963;--accent:#17614a;--panel:#e9efeb;--rule:#dbe3de}
+body{background:#fff;color:var(--ink);font:16px/1.65 "Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;display:grid;grid-template-columns:320px minmax(0,1fr);min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+aside{background:var(--panel);padding:48px 36px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}
+aside img{width:148px;height:148px;border-radius:12px;margin-bottom:24px}
+h1{font-size:27px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+h1 small{font-size:17px;font-weight:500;letter-spacing:0;color:var(--mute);margin-left:4px}
+aside>p{color:var(--mute);margin-top:6px}
+.links{display:flex;flex-direction:column;gap:8px;margin:28px 0;font-size:15px}
+aside .lang{margin:auto 0 0 -8px}
+main{max-width:800px;padding:48px 64px 96px}
+section+section{margin-top:52px}
+h2{font-size:19px;font-weight:700;margin-bottom:16px}
+section>p{margin-bottom:12px;max-width:64ch}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.topics li{background:var(--panel);border-radius:6px;padding:5px 11px;font-size:14.5px}
+.pub{padding:20px 0;border-top:1px solid var(--rule)}
+.pub h3{font-size:16.5px;line-height:1.45;font-weight:600}
+.pub .v{font-size:14.5px;color:var(--accent);margin-bottom:4px}
+.pub .s{margin-top:7px}
+.pub .a{font-size:14px;line-height:1.55;color:var(--mute);margin-top:7px}
+.pub b{color:var(--ink);font-weight:600}
+.pl{display:flex;gap:18px;font-size:14.5px;margin-top:8px}
+.edu li{display:grid;grid-template-columns:104px 1fr;gap:16px;margin-bottom:12px}
+.edu time{color:var(--mute);white-space:nowrap}
+.edu p{font-size:15px;margin-top:2px}
+.edu em{font-style:normal;color:var(--mute);display:block;font-size:15px}
+@media(max-width:860px){
+  body{display:block}
+  aside{position:static;height:auto;padding:28px 24px}
+  aside img{width:96px;height:96px;margin-bottom:16px}
+  .links{flex-flow:row wrap;gap:6px 18px;margin:18px 0 12px}
+  main{padding:36px 24px 72px}
+}
+</style>
 </head>
 <body>
-    <!-- Header -->
-<header>
-    <div class="container">
-        <h1 class="name">Qilong Pan</h1>
-        <p class="tagline">PhD Candidate in Statistics and High Performance Computing</p>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#papers">Papers</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
-</header> 
-    <!-- About Section -->
-<section id="about">
-    <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-            <div class="about-image">
-                <img src="icon.jpg" alt="Qilong Pan" class="profile-image">
-            </div>
-            <div class="about-text">
-                <p>I am a PhD candidate in Statistics and High Performance Computing at King Abdullah University of Science and Technology (KAUST). My research focuses on statistical methods and computational models in data science.</p>
-                <p> My research interests include but are not limited to: </p>
-                <ul>
-                    <li><strong>1. Statistical Learning</strong></li>
-                    <li><strong>2. High Performance Computing</strong></li>
-                    <li><strong>3. GPU acceleration</strong></li>
-                    <!-- <li><strong>4. LLM inference</strong></li> -->
-                </ul>
-                <a href="https://scholar.google.com/citations?user=YOUR_ID&user=_9r8L7UAAAAJ" target="_blank">
-                    <img src="images/gs.png" alt="Google Scholar" width="24">
-                  </a>                   
-            </div>
+<aside>
+  <img src="images/avatar.jpg" alt="Qilong Pan" width="148" height="148">
+  <h1><span lang="en">Qilong Pan</span><span lang="zh">潘启龙 <small>Qilong Pan</small></span></h1>
+  <p lang="en">Senior Principal AI Researcher<br>HUMAIN, Saudi Arabia</p>
+  <p lang="zh">Sr. Principal AI Researcher<br>HUMAIN，沙特阿拉伯</p>
+  <div class="links">
+    <a href="https://scholar.google.com/citations?user=_9r8L7UAAAAJ">Google Scholar</a>
+    <a href="https://github.com/jack-pan-ai">GitHub</a>
+    <a href="https://www.linkedin.com/in/qilongpan">LinkedIn</a>
+  </div>
+  <div class="lang" role="group" aria-label="Language / 语言">
+    <button data-set="en">English</button>
+    <button data-set="zh">中文</button>
+  </div>
+</aside>
+<main>
+  <section>
+    <h2><span lang="en">About</span><span lang="zh">关于我</span></h2>
+    <p lang="en">I am currently working on GPU optimization and voice AI models.</p>
+    <p lang="en">I received my PhD in Statistics from KAUST in 2025, advised by Ying Sun. There I developed Gaussian process methods for large spatial datasets and computer model emulation, and implemented them for GPUs and distributed systems on <a href="https://www.fz-juelich.de/en/jsc/jupiter"><b>JUPITER</b></a>, the supercomputer at the Jülich Supercomputing Centre (JSC).</p>
+    <p lang="zh">我目前从事 GPU 优化和语音 AI 模型方面的工作。</p>
+    <p lang="zh">我于 2025 年获阿卜杜拉国王科技大学（KAUST）统计学博士学位，导师为 Ying Sun 教授。博士期间，我研究面向大规模空间数据和计算机模型仿真的高斯过程方法，并在于利希超级计算中心（JSC）的超级计算机 <a href="https://www.fz-juelich.de/en/jsc/jupiter"><b>JUPITER</b></a> 上完成了 GPU 与分布式实现。</p>
+    <ul class="topics">
+      <li><span lang="en">LLM</span><span lang="zh">大语言模型</span></li>
+      <li><span lang="en">Voice</span><span lang="zh">语音</span></li>
+      <li><span lang="en">GPU and distributed computing</span><span lang="zh">GPU 与分布式计算</span></li>
+      <li><span lang="en">Efficient LLM inference</span><span lang="zh">高效大模型推理</span></li>
+    </ul>
+  </section>
+  <section>
+    <h2><span lang="en">Publications</span><span lang="zh">论文</span></h2>
+    <article class="pub">
+      <p class="v">IEEE Transactions on Parallel and Distributed Systems, 2026</p>
+      <h3>Scaled Block Vecchia Approximation for High-Dimensional Gaussian Process Emulation on GPUs</h3>
+      <p class="s" lang="en">A distributed multi-GPU method that handles 2.56 billion points, with near-linear scaling on up to 512 GPUs.</p>
+      <p class="s" lang="zh">分布式多 GPU 高斯过程方法，可处理 25.6 亿个数据点，在最多 512 块 GPU 上接近线性扩展。</p>
+      <p class="a"><b>Qilong Pan</b>, Sameh Abdulah, Mustafa Abduljabbar, Hatem Ltaief, Andreas Herten, Mathis Bode, Matthew Pratola, Arindam Fadikar, Marc G. Genton, David E. Keyes, Ying Sun</p>
+      <div class="pl">
+        <a href="https://doi.org/10.1109/TPDS.2026.3732178"><span lang="en">Paper</span><span lang="zh">论文</span></a>
+        <a href="https://arxiv.org/abs/2504.12004">arXiv</a>
+        <a href="https://github.com/kaust-es/ParallelScaledBlockVecchiaGP"><span lang="en">Code</span><span lang="zh">代码</span></a>
+      </div>
+    </article>
+    <article class="pub">
+      <p class="v">EuroMLSys, 2026</p>
+      <h3>Why Smaller Is Slower? Dimensional Misalignment in Compressed LLMs</h3>
+      <p class="s" lang="en">Traces why compressed LLMs can fail to speed up on GPUs, and recovers up to 1.5× speedup by aligning dimensions to the hardware.</p>
+      <p class="s" lang="zh">分析压缩后的大模型为何在 GPU 上未必变快，并通过与硬件对齐的维度选择获得最高 1.5 倍加速。</p>
+      <p class="a">Jihao Xin, Tian Lyu, <b>Qilong Pan</b>, Kesen Wang, Marco Canini</p>
+      <div class="pl">
+        <a href="https://doi.org/10.1145/3805621.3807608"><span lang="en">Paper</span><span lang="zh">论文</span></a>
+        <a href="https://arxiv.org/abs/2604.09595">arXiv</a>
+      </div>
+    </article>
+    <article class="pub">
+      <p class="v">Technometrics, 2025</p>
+      <h3>Block Vecchia Approximation for Scalable and Efficient Gaussian Process Computations</h3>
+      <p class="s" lang="en">Conditions on blocks of observations instead of single points, which reduces redundant computation and memory use.</p>
+      <p class="s" lang="zh">以数据块代替单个观测点构造条件分布，减少重复计算和内存开销。</p>
+      <p class="a"><b>Qilong Pan</b>, Sameh Abdulah, Marc G. Genton, Ying Sun</p>
+      <div class="pl">
+        <a href="https://doi.org/10.1080/00401706.2025.2475784"><span lang="en">Paper</span><span lang="zh">论文</span></a>
+        <a href="https://arxiv.org/abs/2410.04477">arXiv</a>
+        <a href="https://github.com/kaust-es/ParallelBlockVecchiaGP"><span lang="en">Code</span><span lang="zh">代码</span></a>
+      </div>
+    </article>
+    <article class="pub">
+      <p class="v">ISC High Performance, 2024</p>
+      <h3>GPU-Accelerated Vecchia Approximations of Gaussian Processes for Geospatial Data using Batched Matrix Computations</h3>
+      <p class="s" lang="en">Batched GPU likelihood evaluation for up to one million locations, up to 1380× faster than exact computation in ExaGeoStat.</p>
+      <p class="s" lang="zh">用批量矩阵运算在单块 GPU 上处理多达一百万个空间位置，比 ExaGeoStat 的精确计算最高快 1380 倍。</p>
+      <p class="a"><b>Qilong Pan</b>, Sameh Abdulah, Marc G. Genton, David E. Keyes, Hatem Ltaief, Ying Sun</p>
+      <div class="pl">
+        <a href="https://doi.org/10.23919/ISC.2024.10528930"><span lang="en">Paper</span><span lang="zh">论文</span></a>
+        <a href="https://arxiv.org/abs/2403.07412">arXiv</a>
+        <a href="https://github.com/kaust-es/ParallelVecchiaGP"><span lang="en">Code</span><span lang="zh">代码</span></a>
+      </div>
+    </article>
+    <article class="pub">
+      <p class="v">Journal of Big Data, 2023</p>
+      <h3>A comparison of machine learning methods for ozone pollution prediction</h3>
+      <p class="s" lang="en">Compares machine learning methods for predicting ozone pollution.</p>
+      <p class="s" lang="zh">比较多种机器学习方法在臭氧污染预测中的表现。</p>
+      <p class="a"><b>Qilong Pan</b>, Fouzi Harrou, Ying Sun</p>
+      <div class="pl">
+        <a href="https://doi.org/10.1186/s40537-023-00748-x"><span lang="en">Paper</span><span lang="zh">论文</span></a>
+      </div>
+    </article>
+  </section>
+  <section>
+    <h2><span lang="en">Experience</span><span lang="zh">工作经历</span></h2>
+    <ul class="edu">
+      <li>
+        <time><span lang="en">Present</span><span lang="zh">至今</span></time>
+        <div><span lang="en">Senior Principal AI Researcher</span><span lang="zh">Sr. Principal AI Researcher</span>
+          <em><span lang="en">HUMAIN, Saudi Arabia</span><span lang="zh">HUMAIN，沙特阿拉伯</span></em>
         </div>
-    </div>
-</section> 
-    <!-- Papers Section -->
-<section id="papers">
-    <div class="container">
-        <h2 class="section-title">Publications & Preprints (Highlighted)</h2>
-        <div class="papers-list">
-            <!-- Include individual paper files -->
-<div class="paper-item">
-    <!-- Paper title -->
-    <h3>Scaled Block Vecchia Approximation for High-Dimensional Gaussian Process Emulation on GPUs</h3>
-    
-    <!-- Authors - edit as needed -->
-    <p class="paper-authors">Pan, Qilong and Abdulah, Sameh and Abduljabbar, Mustafa and Ltaief, Hatem and Herten, Andreas and Bode, Mathis and Pratola, Matthew and Fadikar, Arindam and Genton, Marc G and Keyes, David E and Sun, Ying</p>
-    
-    <!-- Publication venue and year -->
-    <p class="paper-venue">arXiv:2504.12004</p>
-    
-    <!-- Paper images -->
-    <div class="paper-image">
-        <img src="images/SBV-pipeline.jpg" alt="pipeline" style="width: 46%;">
-        <img src="images/SBV-parallel.jpg" alt="parallel" style="width: 46%;">
-        <!-- <img src="images/BV1.2.png" alt="Estimation of parameters" style="width: 30%;"> -->
-    </div>
-    
-    
-    <!-- Paper abstract -->
-    <p class="paper-abstract">We propose a block Vecchia approximation for scalable and efficient Gaussian process computations. Our approach leverages the Vecchia approximation to reduce the computational complexity of Gaussian process computations, allowing for faster and more efficient inference.</p>
-    
-    <!-- Paper links - edit URLs as needed -->
-    <div class="paper-links">
-        <a href="https://www.tandfonline.com/doi/full/10.1080/00401706.2025.2475784" target="_blank" class="paper-link"><i class="fas fa-file-pdf"></i> PDF</a>
-        <a href="https://github.com/kaust-es/ParallelBlockVecchiaGP" target="_blank" class="paper-link"><i class="fas fa-code"></i> Code</a>
-        <!-- <a href="#" target="_blank" class="paper-link"><i class="fas fa-link"></i> DOI</a> -->
-    </div>
-</div> 
-<div class="paper-item">
-    <!-- Paper title -->
-    <h3>Block Vecchia Approximation for Scalable and Efficient Gaussian Process Computations</h3>
-    
-    <!-- Authors - edit as needed -->
-    <p class="paper-authors">Qilong Pan, Sameh Abdulah, Marc G. Genton, Ying Sun</p>
-    
-    <!-- Publication venue and year -->
-    <p class="paper-venue">Technometrics, 2025</p>
-    
-    <!-- Paper images -->
-    <div class="paper-image">
-        <img src="images/BV1.1.png" alt="Fast and accurate estimation log-likelihood" style="width: 30%;">
-        <img src="images/BV1.3.png" alt="Accurate estimation" style="width: 30%;">
-        <img src="images/BV1.2.png" alt="Estimation of parameters" style="width: 30%;">
-    </div>
-    
-    
-    <!-- Paper abstract -->
-    <p class="paper-abstract">We propose a block Vecchia approximation for scalable and efficient Gaussian process computations. Our approach leverages the Vecchia approximation to reduce the computational complexity of Gaussian process computations, allowing for faster and more efficient inference.</p>
-    
-    <!-- Paper links - edit URLs as needed -->
-    <div class="paper-links">
-        <a href="https://www.tandfonline.com/doi/full/10.1080/00401706.2025.2475784" target="_blank" class="paper-link"><i class="fas fa-file-pdf"></i> PDF</a>
-        <a href="https://github.com/kaust-es/ParallelBlockVecchiaGP" target="_blank" class="paper-link"><i class="fas fa-code"></i> Code</a>
-        <!-- <a href="#" target="_blank" class="paper-link"><i class="fas fa-link"></i> DOI</a> -->
-    </div>
-</div> 
-<div class="paper-item">
-    <!-- Paper title -->
-    <h3>GPU-Accelerated Vecchia Approximations of Gaussian Processes for Geospatial Data using Batched Matrix Computations</h3>
-    
-    <!-- Authors - edit as needed -->
-    <p class="paper-authors">Qilong Pan, Sameh Abdulah, Marc G. Genton, David E. Keyes, Hatem Ltaief, Ying Sun</p>
-    
-    <!-- Publication venue and year -->
-    <p class="paper-venue">ISC High Performance, 2024</p>
-    
-    <!-- Paper images -->
-    <div class="paper-image">
-        <img src="images/CV1.1.png" alt="Fast and accurate estimation log-likelihood" style="width: 40%;">
-        <img src="images/CV1.2.png" alt="Accurate estimation" style="width: 50%;">
-        <!-- <img src="images/CV1.3.png" alt="Estimation of parameters" style="width: 30%;"> -->
-    </div>
-    
-    
-    <!-- Paper abstract -->
-    <p class="paper-abstract">We propose a GPU-accelerated Vecchia approximation for scalable and efficient Gaussian process computations. The proposed framework using the KBLAS library is tested on NVIDIA V100/A100/H100 GPUs and achieves 800X to 1300X speedup compared to the ExaGeoStat (exact GPs) implementation. </p>
-    
-    <!-- Paper links - edit URLs as needed -->
-    <div class="paper-links">
-        <a href="https://ieeexplore.ieee.org/abstract/document/10528930" target="_blank" class="paper-link"><i class="fas fa-file-pdf"></i> PDF</a>
-        <a href="https://github.com/kaust-es/ParallelVecchiaGP" target="_blank" class="paper-link"><i class="fas fa-code"></i> Code</a>
-        <!-- <a href="#" target="_blank" class="paper-link"><i class="fas fa-link"></i> DOI</a> -->
-    </div>
-</div> 
-</div>            <!-- Add more paper includes as needed -->
+      </li>
+      <li>
+        <time><span lang="en">Jun–Sep 2025</span><span lang="zh">2025.06–09</span></time>
+        <div><span lang="en">Research Intern</span><span lang="zh">研究实习生</span>
+          <em><span lang="en">Microsoft Research Asia (MSRA)</span><span lang="zh">微软亚洲研究院（MSRA）</span></em>
+          <p lang="en">Worked on scaling physical simulations on GPUs.</p>
+          <p lang="zh">研究物理仿真在 GPU 上的大规模计算。</p>
         </div>
-    </div>
-</section> 
-    <!-- Education Section -->
-<section id="education">
-    <div class="container">
-        <h2 class="section-title">Education</h2>
-        <div class="education-item">
-            <h3>PhD in Statistics and High Performance Computing</h3>
-            <p class="institution">King Abdullah University of Science and Technology, KSA</p>
-            <p class="date">Sep 2021 - Present</p>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2><span lang="en">Education</span><span lang="zh">教育经历</span></h2>
+    <ul class="edu">
+      <li>
+        <time>2023–2025</time>
+        <div><span lang="en">PhD, Statistics</span><span lang="zh">统计学博士</span>
+          <em><span lang="en">King Abdullah University of Science and Technology (KAUST)</span><span lang="zh">阿卜杜拉国王科技大学（KAUST）</span>
+          </em>
         </div>
-        <div class="education-item">
-            <h3>B.S. in Statistics</h3>
-            <p class="institution">Wuhan University of Technology, China</p>
-            <p class="date">Sep 2017 - June 2021</p>
+      </li>
+      <li>
+        <time>2021–2023</time>
+        <div><span lang="en">MS, Statistics</span><span lang="zh">统计学硕士</span>
+          <em><span lang="en">King Abdullah University of Science and Technology (KAUST)</span><span lang="zh">阿卜杜拉国王科技大学（KAUST）</span>
+          </em>
         </div>
-        <div class="education-item">
-            <h3>B.A. in English (Dual Degree)</h3>
-            <p class="institution">Huazhong University of Science and Technology, China</p>
-            <p class="date">Jan 2019 - June 2021</p>
+      </li>
+      <li>
+        <time>2017–2021</time>
+        <div><span lang="en">BS, Statistics</span><span lang="zh">统计学学士</span>
+          <em><span lang="en">Wuhan University of Technology</span><span lang="zh">武汉理工大学</span>
+          </em>
         </div>
-    </div>
-</section> 
-    <!-- Contact Section -->
-<section id="contact">
-    <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-simple">
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:qilong.pan AT kaust.edu.sa">qilong.pan AT kaust.edu.sa</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-linkedin"></i>
-                    <a href="https://linkedin.com/in/qilongpan" target="_blank">linkedin.com/in/qilongpan</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-github"></i>
-                    <a href="https://github.com/Jack-Pan-ai" target="_blank">github.com/Jack-Pan-ai</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-globe"></i>
-                    <a href="https://jack-pan-ai.github.io" target="_blank">jack-pan-ai.github.io</a>
-                </div>
-            </div>
+      </li>
+      <li>
+        <time>2019–2021</time>
+        <div><span lang="en">BA, English (dual degree)</span><span lang="zh">英语学士（双学位）</span>
+          <em><span lang="en">Huazhong University of Science and Technology</span><span lang="zh">华中科技大学</span>
+          </em>
         </div>
-    </div>
-</section> 
-    <!-- Footer -->
-<footer>
-    <div class="container">
-        <div class="footer-content">
-            <p>&copy; 2025 QilongPan. All Rights Reserved.</p>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/qilongpan" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/Jack-Pan-ai" target="_blank"><i class="fab fa-github"></i></a>
-            </div>
-        </div>
-    </div>
-</footer> 
-    <script src="script.js"></script>
+      </li>
+    </ul>
+  </section>
+</main>
+<script>
+const root=document.documentElement;
+function setLang(l){root.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('lang',l)}catch(e){}}
+let saved;try{saved=localStorage.getItem('lang')}catch(e){}
+const asked=new URLSearchParams(location.search).get('lang');
+setLang(['en','zh'].includes(asked)?asked:saved||((navigator.language||'').startsWith('zh')?'zh':'en'));
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
+</script>
 </body>
-</html> 
+</html>
